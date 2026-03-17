@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tư Vấn Bạo Lực Học Đường</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">🛡️</div>
+            <h1>Tư Vấn Bạo Lực Học Đường</h1>
+            <p class="tagline">Xây dựng môi trường học đường an toàn, lành mạnh</p>
+        </div>
+    </header>
+
+    <nav class="navbar">
+        <button class="nav-btn active" onclick="showSection('khainiem')">Khái Niệm</button>
+        <button class="nav-btn" onclick="showSection('phanloai')">Phân Loại</button>
+        <button class="nav-btn" onclick="showSection('daucham')">Dấu Chấm Hỏi</button>
+        <button class="nav-btn" onclick="showSection('huongdan')">Hướng Dẫn</button>
+        <button class="nav-btn" onclick="showSection('hoidap')">Hỏi Đáp</button>
+    </nav>
+
+    <main class="container">
+        <!-- Khái Niệm -->
+        <section id="khainiem" class="content-section active">
+            <h2>Bạo Lực Học Đường là gì?</h2>
+            <div class="info-box">
+                <h3>📖 Định Nghĩa</h3>
+                <p>Bạo lực học đường là bất kỳ hành vi có tính chất gây tổn hại, đe dọa hoặc làm cho một học sinh cảm thấy lo sợ, lo lắng trong môi trường học tập.</p>
+            </div>
+
+            <div class="info-box">
+                <h3>🔍 Nguyên Nhân Chính</h3>
+                <ul>
+                    <li><strong>Mất kiểm soát cảm xúc:</strong> Không biết cách xử lý giận dữ, tức giận</li>
+                    <li><strong>Tìm sự chú ý:</strong> Muốn được công nhân hoặc nổi bật</li>
+                    <li><strong>Ghen tị, đố kỵ:</strong> Vì thành tích học tập hoặc khía cạnh cá nhân</li>
+                    <li><strong>Áp lực từ nhóm bạn:</strong> Sợ bị cô lập nếu không tham gia</li>
+                    <li><strong>Vấn đề gia đình:</strong> Chịu áp lực từ nhà làm lan tỏa đến trường học</li>
+                </ul>
+            </div>
+
+            <div class="info-box">
+                <h3>⚠️ Hậu Quả Của Bạo Lực</h3>
+                <ul>
+                    <li>Tổn thương thể chất: chấn thương, đau đớn</li>
+                    <li>Tâm lý: trầm cảm, lo lắng, mất tự tin</li>
+                    <li>Giáo dục: sụt giảm thành tích, ghê tránh trường học</li>
+                    <li>Xã hội: khó khăn giao tiếp, cô lập bản thân</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Phân Loại -->
+        <section id="phanloai" class="content-section">
+            <h2>Các Hình Thức Bạo Lực Học Đường</h2>
+            
+            <div class="type-card">
+                <h3>💥 Bạo Lực Thể Chất</h3>
+                <p><strong>Định nghĩa:</strong> Sử dụng sức mạnh hoặc công cụ để gây tổn hại về thể xác</p>
+                <p><strong>Ví dụ:</strong></p>
+                <ul>
+                    <li>Đánh, đá, cắn bạn học</li>
+                    <li>Ném đồ vật vào người khác</li>
+                    <li>Kéo tóc, xé quần áo</li>
+                    <li>Sử dụng vũ khí nguy hiểm</li>
+                </ul>
+            </div>
+
+            <div class="type-card">
+                <h3>💔 Bạo Lực Tinh Thần</h3>
+                <p><strong>Định nghĩa:</strong> Sử dụng từ ngữ, hành động để làm tổn thương cảm xúc</p>
+                <p><strong>Ví dụ:</strong></p>
+                <ul>
+                    <li>Nói những lời tục tĩu, chế nhạo</li>
+                    <li>Gọi bằng những cái tên không tử tế</li>
+                    <li>Đe dọa, khủng bố tâm lý</li>
+                    <li>Bôi nhọc, xúc phạm giá trị cá nhân</li>
+                </ul>
+            </div>
+
+            <div class="type-card">
+                <h3>👥 Cô Lập - Bắt Nạt Xã Hội</h3>
+                <p><strong>Định nghĩa:</strong> Tách biệt, loại trừ hoặc bỏ mặc một người khỏi nhóm</p>
+                <p><strong>Ví dụ:</strong></p>
+                <ul>
+                    <li>Không cho tham gia hoạt động nhóm</li>
+                    <li>Quay lưng, không nói chuyện</li>
+                    <li>Nói xấu sau lưng</li>
+                    <li>Tuyên truyền, xúi giục người khác xa lánh</li>
+                </ul>
+            </div>
+
+            <div class="type-card">
+                <h3>📱 Bắt Nạt Trên Mạng (Cyberbullying)</h3>
+                <p><strong>Định nghĩa:</strong> Sử dụng công nghệ để qu騷 rối, đe dọa, xúc phạm</p>
+                <p><strong>Ví dụ:</strong></p>
+                <ul>
+                    <li>Gửi tin nhắn hoặc bình luận xấu độc</li>
+                    <li>Chia sẻ ảnh, video xấu hổ</li>
+                    <li>Tạo tài khoản giả để chế nhạo</li>
+                    <li>Lan truyền tin đồn, thông tin sai lệch</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Dấu Chấm Hỏi -->
+        <section id="daucham" class="content-section">
+            <h2>Dấu Hiệu Nhận Biết Bạo Lực</h2>
+            
+            <div class="warning-box">
+                <h3>🚨 Nếu Bạn Bè Bị Bạo Lực, Thường Sẽ:</h3>
+                <ul>
+                    <li>✗ Sớm đến trường, muộn về (tránh gặp gỡ)</li>
+                    <li>✗ Không muốn nói về trường, thường lặng lẽ</li>
+                    <li>✗ Có vết thương, bầm tím không rõ nguyên nhân</li>
+                    <li>✗ Sợ hãi, lo lắng, hay khóc</li>
+                    <li>✗ Không muốn chơi cùng các bạn</li>
+                    <li>✗ Thất thoát hoặc hỏng hóc đồ dùng thường xuyên</li>
+                    <li>✗ Ăn uống bất thường, mất ngủ</li>
+                    <li>✗ Thành tích học tập sụt giảm đột ngột</li>
+                </ul>
+            </div>
+
+            <div class="warning-box">
+                <h3>🛑 Nếu Bạn Là Nạn Nhân, Bạn Có Thể Cảm Thấy:</h3>
+                <ul>
+                    <li>😟 Sợ hãi, lo lắng khi đến trường</li>
+                    <li>😞 Buồn chán, tự ti, mất tự tin</li>
+                    <li>😤 Tức giận nhưng không dám phản kháng</li>
+                    <li>🤐 Muốn giấu giếm sự việc khỏi gia đình</li>
+                    <li>😴 Mất ngủ hoặc ngủ không sâu giấc</li>
+                    <li>🏥 Những cơn đau đầu, đau bụng vô nguyên nhân</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Hướng Dẫn -->
+        <section id="huongdan" class="content-section">
+            <h2>Cách Xử Lý Khi Gặp Bạo Lực</h2>
+            
+            <div class="step-box">
+                <h3>📋 Nếu Bạn Bị Bạo Lực:</h3>
+                <ol>
+                    <li><strong>Giữ Bình Tĩnh:</strong> Thở sâu, không để cảm xúc chi phối</li>
+                    <li><strong>Thoát Khỏi Tình Huống:</strong> Chạy đến nơi an toàn, tìm người lớn gần nhất</li>
+                    <li><strong>Nói Không Rõ Ràng:</strong> Nói "KHÔNG", "DỪNG LẠI" bằng giọng mạnh mẽ</li>
+                    <li><strong>Xin Giúp Đỡ:</strong> Gọi cảnh sát (113), giáo viên, nhân viên, hoặc cha mẹ</li>
+                    <li><strong>Ghi Chép Sự Việc:</strong> Viết lại ngày, giờ, ai đã làm gì để có bằng chứng</li>
+                    <li><strong>Giữ Bằng Chứng:</strong> Chụp ảnh vết thương hoặc lưu tin nhắn mẫu lạ</li>
+                    <li><strong>Offload cho Người Tin Cậy:</strong> Cha mẹ, giáo viên, hoặc tư vấn viên tâm lý</li>
+                </ol>
+            </div>
+
+            <div class="step-box">
+                <h3>🤝 Nếu Bạn Chứng Kiến Bạo Lực:</h3>
+                <ol>
+                    <li><strong>Đừng Im Lặng:</strong> Chứng kiến mà không làm gì cũng là hành vi sai</li>
+                    <li><strong>Cứu Người Bị Hại:</strong> Giúp họ thoát khỏi tình huống, đưa đến nơi an toàn</li>
+                    <li><strong>Gọi Người Lớn:</strong> Tìm giáo viên, nhân viên trường học, bảo vệ</li>
+                    <li><strong>Không Xúi Giục:</strong> Không quay video, không cổ vũ cho kẻ bạo hành</li>
+                    <li><strong>Hỗ Trợ Nạn Nhân:</strong> Tỏ thái độ ủng hộ, nghe họ nói chuyện sau đó</li>
+                    <li><strong>Báo Cáo Cho Người Lớn:</strong> Kể lại sự việc cho thầy cô hoặc cha mẹ</li>
+                </ol>
+            </div>
+
+            <div class="emergency-box">
+                <h3>🆘 Thông Tin Liên Hệ Khẩn Cấp</h3>
+                <p><strong>Cảnh Sát:</strong> 113</p>
+                <p><strong>Đường Dây Nóng Trẻ Em:</strong> 111</p>
+                <p><strong>Tư Vấn Tâm Lý:</strong> Hỏi thầy hiệu trưởng hoặc phòng giáo dục</p>
+                <p><strong>Cha Mẹ / Gia Đình:</strong> Hãy luôn nói chuyện với cha mẹ</p>
+            </div>
+        </section>
+
+        <!-- Hỏi Đáp -->
+        <section id="hoidap" class="content-section">
+            <h2>Gửi Câu Hỏi & Tư Vấn</h2>
+            
+            <form class="feedback-form" onsubmit="submitQuestion(event)">
+                <div class="form-group">
+                    <label for="name">Tên của bạn (tùy chọn):</label>
+                    <input type="text" id="name" placeholder="Tên của bạn">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email hoặc số điện thoại liên hệ:</label>
+                    <input type="text" id="email" placeholder="Email hoặc SĐT" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="situation">Hoàn Cảnh / Câu Hỏi:</label>
+                    <textarea id="situation" placeholder="Mô tả tình huống hoặc câu hỏi của bạn..." rows="6"></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label>
+                        <input type="checkbox" required>
+                        Tôi đồng ý với điều khoản bảo mật thông tin
+                    </label>
+                </div>
+
+                <button type="submit" class="btn-submit">Gửi Câu Hỏi</button>
+            </form>
+
+            <p style="text-align: center; margin-top: 20px; color: #666; font-size: 14px;">
+                ✔️ Thông tin của bạn được bảo mật. Chúng tôi sẽ liên hệ trong vòng 24-48 giờ.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p><strong>📍 Liên hệ với chúng tôi:</strong></p>
+            <p>Sở Giáo Dục & Đào Tạo | Trung Tâm Tư Vấn Học Sinh</p>
+            <p>📱 Hotline: 1900-1234 | 📧 support@schoolsafe.vn</p>
+            <p style="margin-top: 15px; font-size: 12px; color: #999;">
+                © 2026 Tư Vấn Bạo Lực Học Đường | Xây Dựng Một Trường Học An Toàn
+            </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

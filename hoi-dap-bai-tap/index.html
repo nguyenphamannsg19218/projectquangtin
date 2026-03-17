@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hỏi Đáp Nhanh Bài Tập</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">📚</div>
+            <h1>Hỏi Đáp Nhanh Bài Tập</h1>
+            <p class="tagline">Giải đáp thắc mắc học tập - Hiểu bài thay vì chỉ lấy đáp án</p>
+        </div>
+    </header>
+
+    <nav class="navbar">
+        <button class="nav-btn active" onclick="showSection('gioidieu')">Giới Thiệu</button>
+        <button class="nav-btn" onclick="showSection('monhoc')">Các Môn Học</button>
+        <button class="nav-btn" onclick="showSection('cachtim')">Cách Học Tốt</button>
+        <button class="nav-btn" onclick="showSection('hoidap')">Hỏi Đáp</button>
+    </nav>
+
+    <main class="container">
+        <!-- Giới Thiệu -->
+        <section id="gioidieu" class="content-section active">
+            <h2>Hỗ Trợ Học Tập Cho Học Sinh</h2>
+            
+            <div class="info-box">
+                <h3>🎯 Mục Đích Của Trang Web</h3>
+                <p>Trang web này được tạo ra để giúp các em học sinh:</p>
+                <ul>
+                    <li>✅ Giải đáp những thắc mắc khó khăn trong quá trình học tập</li>
+                    <li>✅ Cung cấp <strong>hướng dẫn từng bước</strong> thay vì chỉ đáp án</li>
+                    <li>✅ Giúp em hiểu bài sâu hơn, không chỉ biết làm</li>
+                    <li>✅ Gợi ý các cách học tập hiệu quả</li>
+                    <li>✅ Hỗ trợ nhanh chóng các bài tập khó</li>
+                </ul>
+            </div>
+
+            <div class="info-box">
+                <h3>📖 Được Hỗ Trợ Các Môn Học</h3>
+                <ul>
+                    <li>🔢 <strong>Toán Học:</strong> Số học, đại số, hình học, lượng giác</li>
+                    <li>📝 <strong>Tiếng Việt:</strong> Ngữ pháp, văn phong, tác phẩm văn học</li>
+                    <li>🇬🇧 <strong>Tiếng Anh:</strong> Văn pháp, từ vựng, đọc hiểu</li>
+                    <li>🔬 <strong>Hoá Học:</strong> Phản ứng hóa học, bảng tuần hoàn</li>
+                    <li>⚛️ <strong>Vật Lý:</strong> Định luật, năng lượng, chuyển động</li>
+                    <li>🧬 <strong>Sinh Học:</strong> Tế bào, di truyền, sinh thái</li>
+                    <li>🌍 <strong>Địa Lý:</strong> Địa chính trị, khí hậu, địa hình</li>
+                    <li>📜 <strong>Lịch Sử:</strong> Sự kiện, giai đoạn lịch sử</li>
+                </ul>
+            </div>
+
+            <div class="info-box">
+                <h3>⚡ Cách Hoạt Động</h3>
+                <ol>
+                    <li>Em đặt câu hỏi, giải thích bài tập em không hiểu</li>
+                    <li>Chúng tôi phân tích bài tập của em</li>
+                    <li>Cung cấp <strong>gợi ý và hướng dẫn</strong> từng bước</li>
+                    <li>Em tự làm lại, tăng khả năng hiểu bài</li>
+                    <li>Nếu cần, có thể nhờ giải thích thêm</li>
+                </ol>
+            </div>
+
+            <div class="warning-box">
+                <h3>⚠️ Lưu Ý Quan Trọng</h3>
+                <p><strong>❌ Chúng tôi KHÔNG:</strong></p>
+                <ul>
+                    <li>Làm bài tập thay bạn mà chỉ đưa đáp án</li>
+                    <li>Giúp copy bài từ em học sinh khác</li>
+                    <li>Cung cấp lời giải gian lận hoặc sai sự thật</li>
+                </ul>
+                <p><strong>✅ Chúng tôi SẼ:</strong></p>
+                <ul>
+                    <li>Hướng dẫn em cách suy nghĩ và giải quyết đúng</li>
+                    <li>Giải thích lý do TẠI SAO cách làm đó đúng</li>
+                    <li>Cho em bài tập tương tự để em luyện tập thêm</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Các Môn Học -->
+        <section id="monhoc" class="content-section">
+            <h2>Hướng Dẫn Theo Từng Môn Học</h2>
+            
+            <div class="subject-card">
+                <h3>🔢 Toán Học</h3>
+                <p><strong>Lĩnh vực:</strong> Số học, đại số, hình học, lượng giác, giải tích</p>
+                <p><strong>Lời khuyên:</strong></p>
+                <ul>
+                    <li>Đừng nhớ máy móc, hãy hiểu tại sao công thức đó đúng</li>
+                    <li>Vẽ sơ đồ, biểu đồ để hình dung bài toán</li>
+                    <li>Làm bài từ dễ đến khó từng bước</li>
+                    <li>Kiểm tra lại đáp án bằng cách thay số vào</li>
+                </ul>
+            </div>
+
+            <div class="subject-card">
+                <h3>📝 Tiếng Việt</h3>
+                <p><strong>Lĩnh vực:</strong> Ngữ pháp, tác phẩm, tác giả, văn phong</p>
+                <p><strong>Lời khuyên:</strong></p>
+                <ul>
+                    <li>Đọc kỹ, xác định chủ đề của bài viết</li>
+                    <li>Ghi chú từ khóa khi đọc tác phẩm</li>
+                    <li>Viết luận cần: mở bài, thân bài, kết bài rõ ràng</li>
+                    <li>Học qua các tác phẩm kinh điển được giảng dạy</li>
+                </ul>
+            </div>
+
+            <div class="subject-card">
+                <h3>🇬🇧 Tiếng Anh</h3>
+                <p><strong>Lĩnh vực:</strong> Từ vựng, ngữ pháp, đóc hiểu, thuyết trình</p>
+                <p><strong>Lời khuyên:</strong></p>
+                <ul>
+                    <li>Học từ vựng theo chủ đề, không học ngẫu nhiên</li>
+                    <li>Nghe tiếng Anh hàng ngày (nhạc, phim, podcast)</li>
+                    <li>Viết và nói thường xuyên, không sợ lỗi</li>
+                    <li>Ghi chú các mẫu câu hay và tái sử dụng</li>
+                </ul>
+            </div>
+
+            <div class="subject-card">
+                <h3>🔬 Hoá Học / ⚛️ Vật Lý</h3>
+                <p><strong>Lĩnh vực:</strong> Phản ứng, định luật, năng lượng, công cơ học</p>
+                <p><strong>Lời khuyên:</strong></p>
+                <ul>
+                    <li>Hiểu công thức, không chỉ thuộc lòng</li>
+                    <li>Làm thí nghiệm nếu có thể để hình dung</li>
+                    <li>Vẽ sơ đồ, biểu đồ về các quá trình</li>
+                    <li>So sánh với các hiện tượng trong cuộc sống thực</li>
+                </ul>
+            </div>
+
+            <div class="subject-card">
+                <h3>🧬 Sinh Học</h3>
+                <p><strong>Lĩnh vực:</strong> Tế bào, di truyền, sinh thái, cơ thể sinh vật</p>
+                <p><strong>Lời khuyên:</strong></p>
+                <ul>
+                    <li>Vẽ mô hình tế bào, cơ thể con người</li>
+                    <li>Liên kết với các quá trình trong cơ thể thực</li>
+                    <li>Phân loại và so sánh các chủng loại</li>
+                    <li>Hiểu tầm quan trọng của sinh học trong đời sống</li>
+                </ul>
+            </div>
+
+            <div class="subject-card">
+                <h3>🌍 Địa Lý / 📜 Lịch Sử</h3>
+                <p><strong>Lĩnh vực:</strong> Sự kiện, giai đoạn, địa hình, xã hội, chính trị</p>
+                <p><strong>Lời khuyên:</strong></p>
+                <ul>
+                    <li>Ghi nhớ dòng thời gian các sự kiện quan trọng</li>
+                    <li>Vẽ bản đồ để hiểu vị trí địa lý</li>
+                    <li>Tìm hiểu nguyên nhân và hệ quả của các sự kiện</li>
+                    <li>Liên kết với tình hình hiện tại</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Cách Học Tốt -->
+        <section id="cachtim" class="content-section">
+            <h2>Kỹ Thuật Học Tập Hiệu Quả</h2>
+            
+            <div class="tip-box">
+                <h3>1️⃣ Kỹ Thuật Pomodoro</h3>
+                <p>Học 25 phút, nghỉ 5 phút. Sau 4 vòng, nghỉ dài 15-30 phút.</p>
+                <ul>
+                    <li>Tăng tập trung và hiệu suất</li>
+                    <li>Giảm căng thẳng và mệt mỏi</li>
+                    <li>Dễ nhớ bài hơn</li>
+                </ul>
+            </div>
+
+            <div class="tip-box">
+                <h3>2️⃣ Phương Pháp Cornell Notes</h3>
+                <p>Chia trang giấy thành 3 phần:</p>
+                <ul>
+                    <li><strong>Phần bên trái (1/3):</strong> Ghi câu hỏi về bài học</li>
+                    <li><strong>Phần bên phải (2/3):</strong> Ghi chép các điểm chính</li>
+                    <li><strong>Phần dưới:</strong> Viết tổng kết (summary)</li>
+                </ul>
+            </div>
+
+            <div class="tip-box">
+                <h3>3️⃣ Lặp Lại Buổi Học (Spaced Repetition)</h3>
+                <ul>
+                    <li>Ôn bài sau 1 giờ</li>
+                    <li>Ôn bài sau 1 ngày</li>
+                    <li>Ôn bài sau 1 tuần</li>
+                    <li>Ôn bài sau 1 tháng</li>
+                </ul>
+            </div>
+
+            <div class="tip-box">
+                <h3>4️⃣ Dạy Lại Cho Người Khác (Feynman Technique)</h3>
+                <ul>
+                    <li>Chọn một chủ đề bạn vừa học</li>
+                    <li>Giải thích bằng tiếng thường, không dùng jargon</li>
+                    <li>Xác định những chỗ em không hiểu</li>
+                    <li>Quay lại sách và học lại các phần đó</li>
+                </ul>
+            </div>
+
+            <div class="tip-box">
+                <h3>5️⃣ Tạo Tư Duy Map (Mind Mapping)</h3>
+                <ul>
+                    <li>Vẽ chủ đề chính ở giữa</li>
+                    <li>Vẽ các nhánh cho các khái niệm liên quan</li>
+                    <li>Thêm chi tiết cho mỗi nhánh</li>
+                    <li>Sử dụng màu sắc và hình vẽ</li>
+                </ul>
+            </div>
+
+            <div class="success-box">
+                <h3>✅ Bí Quyết Học Tập Tốt</h3>
+                <ul>
+                    <li>🎯 <strong>Có mục tiêu rõ ràng:</strong> "Tôi sẽ hiểu phần này bằng cách..."</li>
+                    <li>💪 <strong>Kiên trì:</strong> Không bỏ cuộc với bài tập khó</li>
+                    <li>📚 <strong>Ôn tập thường xuyên:</strong> Không chỉ học trước kiểm tra</li>
+                    <li>🤝 <strong>Hợp tác:</strong> Học với bạn, thảo luận, giảng dạy lẫn nhau</li>
+                    <li>😴 <strong>Ngủ đủ:</strong> Não cần nghỉ ngơi để ghi nhớ</li>
+                    <li>🍎 <strong>Ăn khỏe:</strong> Cơ thể khỏe mạnh, tập trung tốt hơn</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Hỏi Đáp -->
+        <section id="hoidap" class="content-section">
+            <h2>Gửi Câu Hỏi Bài Tập</h2>
+            
+            <form class="feedback-form" onsubmit="submitQuestion(event)">
+                <div class="form-group">
+                    <label for="name">Tên của bạn (tùy chọn):</label>
+                    <input type="text" id="name" placeholder="Tên của bạn">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email hoặc số điện thoại liên hệ:</label>
+                    <input type="text" id="email" placeholder="Email hoặc SĐT" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="subject">Môn học / Chủ đề:</label>
+                    <input type="text" id="subject" placeholder="VD: Toán - Phương trình bậc 2" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="question">Bài Tập / Câu Hỏi:</label>
+                    <textarea id="question" placeholder="Viết rõ bài tập bạn gặp khó khăn..." rows="4"></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="attempts">Bạn đã cố gắng giải quyết như thế nào?</label>
+                    <textarea id="attempts" placeholder="Mô tả những gì bạn đã thử..." rows="4"></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="difficulty">Mức độ khó:</label>
+                    <select id="difficulty" required>
+                        <option value="">-- Chọn mức độ --</option>
+                        <option value="easy">Dễ (chưa hiểu khái niệm)</option>
+                        <option value="medium">Trung bình (hiểu nhưng không biết cách làm)</option>
+                        <option value="hard">Khó (hoàn toàn bí ẩn)</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>
+                        <input type="checkbox" required>
+                        Tôi cam kết điều này là bài làm của chính tôi, không copy
+                    </label>
+                </div>
+
+                <button type="submit" class="btn-submit">Gửi Câu Hỏi</button>
+            </form>
+
+            <p style="text-align: center; margin-top: 20px; color: #666; font-size: 14px;">
+                ✔️ Chúng tôi sẽ phân tích bài của bạn và gửi hướng dẫn từng bước trong vòng 12-24 giờ.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p><strong>📍 Liên hệ với chúng tôi:</strong></p>
+            <p>Trung Tâm Hỗ Trợ Học Tập Trực Tuyến</p>
+            <p>📱 Hotline: 1900-2000 | 📧 support@learnhelp.vn</p>
+            <p style="margin-top: 15px; font-size: 12px; color: #999;">
+                © 2026 Hỏi Đáp Nhanh Bài Tập | Giúp Em Hiểu Bài, Không Chỉ Lấy Đáp Án
+            </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
